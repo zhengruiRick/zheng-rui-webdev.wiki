@@ -1,0 +1,12 @@
+Proof of Concept
+-----------------
+1. The home page
+~~~~~~~~~~~~~~~
+
+You can find a current weather in Boston div, it is getting information from API
+
+2. Dell warranty information
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Log in as a general user, click *All available list*, click the button after a laptop equipment, you will find a click for information, this button will help you get the device's information according to the service tag attribute of the equipment object
+(This function is not available due to the unauthorized API key from my company's Dell Direct Tech account), but it is very similar to weather information
