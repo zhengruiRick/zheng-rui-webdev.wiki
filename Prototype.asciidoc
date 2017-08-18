@@ -1,0 +1,38 @@
+ Testing
+-----------------
+User to user relationship
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Three kinds of user in this project 
+
+
+* *Admin*: Have control to everything
+* *General User*: Only can read, change password of itself
+* *Anonymous*: The user without login
+
+User to domain relationship
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Three domain object in total
+
+
+* *User* (If it can be count as a domain object)
+* *Equipment*
+. Admin can read create, edit, delete All the Equipment.
+. General user can read and edit part of the Equipment (change the reserved status).
+. Anonymous User can read part of the Equipment (the one with attribute is available)
+* *Task*
+. Admin can read, delete the Task
+. General user can create the Task
+. An anonymous cannot do anything with the Task
+
+
+How to test 
+~~~~~~~~~~~~~~~~~~
+* *Anonymous user* 
+. Go to home page *without login*, click *All available equipment* Button to check the list of equipment that is marked as available
+. Log in as a General User in the same page(Page All available equipment), and then you can click ">" button to with the view and equipment detailed information and then you can click *reserve* button to reserve this, a task with be created and the equipment you choose's data will change(it will add userId).
+. Now go to home page, the *Equipment reserved by me* List will show the name of the equipment just choose.
+. At the home page, log in as a General User, you can find a button of *change my password*, general user can view the information there as well as change the password
+. Log in as an admin, click *my work platform*, admin can see the task that the General User just created so you know you have job to do. And after admin done the job, admin can click the button after the task to delete that.
+. Log in as an admin. click *my work platform*, admin can create a new user, a new equipment, change the detailed information of the user and the equipment. Note this project is not allowed users to create the user object themselves but will need the help of an admin for security reasons
